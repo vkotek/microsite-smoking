@@ -1,0 +1,16 @@
+{
+  "name": "ASHTRUTH — Before You Light the Next One",
+  "short_name": "ASHTRUTH",
+  "description": "Shocking verified facts about smoking, personal cost calculator, health impacts, and recovery timeline.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#0b0c0e",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
