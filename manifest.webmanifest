@@ -1,7 +1,8 @@
 {
-  "name": "ASHTRUTH — Before You Light the Next One",
+  "lang": "cs",
+  "name": "ASHTRUTH — Než si zapálíš další",
   "short_name": "ASHTRUTH",
-  "description": "Shocking verified facts about smoking, personal cost calculator, health impacts, and recovery timeline.",
+  "description": "Ověřená fakta o kouření, kalkulačka osobních nákladů, zdravotní dopady a časová osa regenerace v češtině a angličtině.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b0c0e",
